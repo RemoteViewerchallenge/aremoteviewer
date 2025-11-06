@@ -1,0 +1,605 @@
+{
+  "package_info": {
+    "name": "Free Alternative Remote Viewer Package",
+    "version": "1.0.0",
+    "created": "2025-06-22T14:25:21.668877",
+    "description": "Complete free alternative to Cesium/MapTiler using NASA and Mapillary APIs"
+  },
+  "api_test_results": {
+    "total_locations_tested": 8,
+    "nasa_success_rate": "0.0%",
+    "mapillary_success_rate": "87.5%",
+    "overall_success_rate": "87.5%",
+    "test_results": [
+      {
+        "location": {
+          "name": "Times Square, NYC",
+          "lat": 40.758,
+          "lon": -73.9855
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "2460367157431176",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -73.984595299972,
+                  40.758551099972
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-mso1QWb7AFDDn-rG5xYSm8Nb_t2J1mpcKTLD_JMjzkoY2c5SrRbmXNEcbwjzpmdB2Tt7SeBHi-Vvrymyn_vGx6OGg8X8Yjvg_FnGm4ALR6muEaPqCouwuYyBa8jkcNM_xBRu41BehU4dYeOKvHA?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=MboBVK9tfWymyvrj26Laxw&_nc_oc=Admy4mafdAnB3-Bs16Qr-88fuC3A1McIF24t3HNhdJskvgR7vAds-bg4n1v02R8iUwI&ccb=10-5&oh=00_AfMYR16WowBkYLaRzFG7KxBB2yzMiXTWTFtqf_A90-KThQ&oe=687FAF89&_nc_sid=201bca"
+            },
+            {
+              "id": "2349755828489419",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -73.9854147,
+                  40.758352
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-td7-PoZs2k5fQqYpAQPHJXS1cVzqd241aRQBRZqXLi1XjFjygw8l-SJFHvuR4rBKtjsZLZM8Ev-jkc0-NMVsXpzVcnKmnSJbc9HTJGHthN-WHMCAWUZSAiKtUyQ2wcAihGgKDe9MUvkfT0qMRnA?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=MboBVK9tfWymyvrj26Laxw&_nc_oc=AdnSMIvgbhkuzExEh0UBmV7J3rDULyHG0vq7GmKtyoEzxVsVUus-zFr82T4YJJ-d7gk&ccb=10-5&oh=00_AfPMi4COAOr-yi3Qnws_jd-rHbwXe0atodLlWodbsjtAiQ&oe=687FC2A8&_nc_sid=201bca"
+            },
+            {
+              "id": "2197003460458964",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -73.985111,
+                  40.758662299972
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9AxRxYtlaMsNZXHG4WNfrPvcD27LmFZEPkyZY7sa5YR0fhyx1vzQJefvtM7qQLbSpba1mXpXgPWyGC8vdvpFll-G0CExUtw0XN-ZMVjkwX6-bQAf9hDP-3-P_dSvu2BwDZsU6tQg_mNVYAhRenaw?stp=s1024x512&edm=AOnQwmMEAAAA&_nc_gid=MboBVK9tfWymyvrj26Laxw&_nc_oc=Adn0bcYNnOpJQJAGWN2vueDVMvZFYMkSXtF__qgLq1teL4KLhNzhXH_2yYkK3NqZy00&ccb=10-5&oh=00_AfPMKAj301Egg9tfkp17IJ6EU7p42tpIc3SrUvkm2TmstA&oe=687FA347&_nc_sid=201bca"
+            },
+            {
+              "id": "2559604291010271",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -73.985214,
+                  40.758672
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An--dIIbd2uAnCObil8pcQ8yvtOO4LlvNZRzCwIQAYigrj1UABo2b43eo1q23ggR2oLofXFKZtzIRV37X0jYpFN5JqBvicNkHMC5-hOMF3ak1ZWJbix-IO21ExoFDoei0XOqLdV9PrlK6YLvu1YF_g?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=MboBVK9tfWymyvrj26Laxw&_nc_oc=AdkiY5LJsPKcJsUY_hoyRBoRxy0aIOD6Mjb4UhWutiX-q4fDXk7kiUFxLCXBQIgTGyc&ccb=10-5&oh=00_AfMeIt8t8TvR_g6npCw-Cr7Ygil3azS4dJ4ot2dXukX_CA&oe=687FCF09&_nc_sid=201bca"
+            },
+            {
+              "id": "2522879164513210",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -73.985480999972,
+                  40.758460399972
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An8oxoRR-85Jcjv4wogUMVPGwfJiM5-SfvrqbSwDHkjZIwLq_GrE5qPkwUNzU5IfN1wQWBsDGXKKBPQIIHxQKjXB-8Id9gBLMlqbKOOVQqC-yiKqlv06K7I3mUo0j1BlWI4nNcFzTo8TD8ototIcgt0?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=MboBVK9tfWymyvrj26Laxw&_nc_oc=AdkaOurqnfErTOFnTFwSH_b8pKm17KwjkP49rw6f_Si6HkwkNUH8K7XXQXLvAKcpJlE&ccb=10-5&oh=00_AfNHSxtHRq0Y_VHxSB7coyRVUNY0ZWdaY81L4N4OpAvXjQ&oe=687FD18C&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Eiffel Tower, Paris",
+          "lat": 48.8584,
+          "lon": 2.2945
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "3688854147890804",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  2.2946197,
+                  48.85833988
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-Qaswbh8AfK9IAsOB_-cXqejB4AONLVR1mKbMNcX8stH3sIX-qzdiWTKAJMdoLDN7vk4H8PZ-jecd0UTxtB8150SriCpdWVD8lo5Sjk9fpTdpIs6zW4HDrASzKzXd7G0BVJ7PwtPjJFsGO1QWN9aU?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=056alhzm28sGUa-HJCljQg&_nc_oc=AdlDLFdbynseFlvoCbKsrgCIvnTvO3qSiwaRiAo_-anonU0PnlBewGkQZYgZAU0_kK4&ccb=10-5&oh=00_AfMqeFr9yiNrZ_u-FQi5ZVKw45TPlt-t1pvGWMsFaUKtMA&oe=687FA887&_nc_sid=201bca"
+            },
+            {
+              "id": "4150487738351655",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  2.29430801,
+                  48.85826196
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9iAA0YqWC8kWl2_mZb3HjDW_GJ58E-W9SjqdirrNl-PikpmJdOCNtEzwgT-2HVVlcka1YaFJVe-KJyVcZWnId_-ScugR7SpK_-Fh2Vm7jP43iINt8unUqTMwFLpSJ90pBILOCEUv2hKFS9-t_Vd0U?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=056alhzm28sGUa-HJCljQg&_nc_oc=Adk3B96yth_Rt4FLzcxPujSjUlmY5ZDvwzOkWilLJCdw_xE5XXUmn1pmGYi9tiLmci4&ccb=10-5&oh=00_AfPxqXeEjjYyaCnO097gmgFd0xxDI3J1IJSTCXHPBHWzCw&oe=687FBE02&_nc_sid=201bca"
+            },
+            {
+              "id": "3017619805126404",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  2.294067,
+                  48.858335
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_JoNw_BXw_ggGV6LkPVJ3WtIvUOkKMtInfSlpZ90ESkIyt7X0eryZH1m3X_2NLD6yJnLUpdMA8fmwAX6R5BjzdRp7Uzw0ep4f4YTaSXHQzH6t-KQILiJSWAOKMXgIHo0db6gdrK2pc2jE0wlAQlA?stp=s1024x540&edm=AOnQwmMEAAAA&_nc_gid=056alhzm28sGUa-HJCljQg&_nc_oc=Adnzorg_W8Mb4b6jWQNMyxtUhyAyV96xffjMF6OYRSpmr2YO_3zrasCdo3ggIW7SLtY&ccb=10-5&oh=00_AfORXl2tfhVKhbx6_h8C3Uahnujo0kOH-JLJqvpHo50iqw&oe=687FA6EF&_nc_sid=201bca"
+            },
+            {
+              "id": "3919847001449139",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  2.294067,
+                  48.858335
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9V7-bZWvXMEeI3tb0ST1TSN6e7parB6SQ2rLSdmL-c44o09wWF-ip11CpK1OV_3f6tBzXzlo9yHH9a_ItDujRbugeu8kJSbgpz9m2aiqdVALRZ-7qf5pr_2K1zM0nbFfoXEJJHzspq8COq7Pqgk0M?stp=s1024x540&edm=AOnQwmMEAAAA&_nc_gid=056alhzm28sGUa-HJCljQg&_nc_oc=AdmxXhvOrniJ12uvI5y3ScYYmv50uj-xG-2D5SiMIVnDnDu22wWrN852yv1oZ1Hy9L0&ccb=10-5&oh=00_AfNKpIL7NvKHV8LgdWMQasixHCsQKcIci1TMME_MdJrbbg&oe=687F9F6A&_nc_sid=201bca"
+            },
+            {
+              "id": "1838117626355422",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  2.294067,
+                  48.858335
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_a6HjTna2lvnm83fdfmMA28SlymxRgXZf_UsTBEIKFPRITKULdwzS3zosDERwemZHCa9xAvqWDZpF8UKI044DZqTrOKngTm0D_m9XeYPWwLjmkEKNIzI9FWP9R9J6P5kmzw9TagVPa4m0D2DeBww?stp=s1024x540&edm=AOnQwmMEAAAA&_nc_gid=056alhzm28sGUa-HJCljQg&_nc_oc=AdkY3A4N0huZcQ-Gy5-9BcZZPU8QQr2YA4QXJpUJucANsSMrlaLEr76JXld27_fJ7GU&ccb=10-5&oh=00_AfMUahuRjzyjwbE5zc8DvnzyIWsPa2YETjXV4Kh__GAe3w&oe=687FC8E1&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Tokyo Tower, Japan",
+          "lat": 35.6586,
+          "lon": 139.7454
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "2793731017511033",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  139.74603166667,
+                  35.658748333333
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-4QUdhMeswQuBAxUXPPgjG-d4QArmZZNdjroEL-uJdHOYqfBDc6yB6ovFFrfuTRhPocXz707N0-xl5y6zc7OnFGDv1R2fH9ctZHzel1cdW1TjcUDojBvcWqaZZzSXi02vBduqiCt0Hzt87wOy6uJo?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=IaVF4TdomB3xnwxwR4nLCQ&_nc_oc=AdlYo14b5ziasznrWF58T2g9WHvcZ3TmZNp7hId6hIB7Sg6dkhqG4c1He8qIxxaHV7Y&ccb=10-5&oh=00_AfMjb7lM40c9wzhQObLNnKou8NLPHnP0ptPQ43LPO8FvWA&oe=687FAA9D&_nc_sid=201bca"
+            },
+            {
+              "id": "1814139898763401",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  139.74596333333,
+                  35.658553333333
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-O2MxR5CBfPGAUJGtmiXST5BRvSk-EPGt_1Fudwe_k2XfaR8-UOt5MfY4HxVuXQvKIFyziUHdLQ_t59dTa7P7i7r9LjSMiY-A1HfBIbV9bjRmGdi6TVHpE_4XHdJp1p9sKjfj2TfvojpXdPHWgCaA?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=IaVF4TdomB3xnwxwR4nLCQ&_nc_oc=Admcyovyr5QfT4TF7AFDgAnPrfqZkiNyBsnCz1nQRWAbdyU5EV1rxPK-GACJPxKVgTM&ccb=10-5&oh=00_AfPCYvsEPyfPANt6UXwR_cNDp09tv6cOePWKjpcll2tbcA&oe=687FACC4&_nc_sid=201bca"
+            },
+            {
+              "id": "1436112763547488",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  139.74505555556,
+                  35.658780555556
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9Y97rQIf9PHXv0rrkVVLD62u5QSac29BFD1nshtE3jsXOzbpGuzRTHDfqglnBnL8OaMSambrm-Vq99JB8N42_PcL9N1rG0gcEMKT5_QjUqB2CrI2xgBwnCfDNfgQfaFDzh-I_wo5svEfYS4yK23A?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=IaVF4TdomB3xnwxwR4nLCQ&_nc_oc=AdnkKwLuvo-wfIOboa1YsiKbhLidpuMHAhgRysyerro9VO7LDZP_O1ui-qX5QZwliIk&ccb=10-5&oh=00_AfMQvshoKlJgT4kiauEbKQu1n6zoOnrHGbSsWUGptM4AaA&oe=687FD29D&_nc_sid=201bca"
+            },
+            {
+              "id": "3350652575255272",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  139.74551944444,
+                  35.658938888889
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_6WBVt5O2mAMP2Meh_3RTXpOaD0BmFmP-YoB9147SahZ43LuorWO2GzoVC-CRJ-QA6sM6cK5-yb2E-IAJX0TseUjDD3vY42f_Bm7lTjp_6xwWiLF-ZgCyHqONX9LUBlBSxRPBdOfNDGh0TgTgz0w?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=IaVF4TdomB3xnwxwR4nLCQ&_nc_oc=AdliaNh8ARlzOIIDX6wngnAc-5ip7Gfl7HCxiF7Kdy3qwErGrOGBxujpk0Y-_cI8I00&ccb=10-5&oh=00_AfNWXVI4HEUAbVtUhUm-xNDVhmOzEuNiseUbmlpLLrh-0Q&oe=687FC688&_nc_sid=201bca"
+            },
+            {
+              "id": "3338313949773418",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  139.74576666667,
+                  35.6594
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An97ZAd-flE2APoBFzp-o7cOYEgAn4rH1jUqnOTOd-raS_pDn-alKTbrg0HmEaxwAh_w9AWqNCeqxPGvFfw4ZdtcLJcBwmw6KcT3xssbl1vynLGf3s2biEDJdN6bJ5MS5O82xQwI8q2gj1g3q3rxqw?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=IaVF4TdomB3xnwxwR4nLCQ&_nc_oc=Adnt0Eu0Ii43BsBCyUESvHDNZG8Zo8CmhC53U12WFkLthsgxBeimRC7bfjOK5QpfRG8&ccb=10-5&oh=00_AfMoQM1Cv24Oq9kne9HDvtpogvWQlGRrDMOG7U1W0_DQZg&oe=687FD2F7&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Sydney Opera House",
+          "lat": -33.8568,
+          "lon": 151.2153
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "1686521378198154",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  151.21479,
+                  -33.857725
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_OvNc552mVw5Kj2-p2KvrkfeyWr10vF07KNl-TYCxYvmUw-xYkoFb8cKwpFMr9zZQoeHE_soX71pY7La7psEfpSxFWWdJG9VdKhrVgHCwk60TxuOV_gmfVgshjYJfCaWBCP--gwNv93PXc7McDGw?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=BevXeXYPACKknLAdbVD3iA&_nc_oc=AdlipopTC1LhkQvUTZhCuNhba7mH26-7Piz3rmRukTWU4IB_XaTcRsq1qLBiLazMdTE&ccb=10-5&oh=00_AfOZPTPCVpSw3xqLxu986tXaswkrW6uXpT_sI0gaBasBmA&oe=687FC194&_nc_sid=201bca"
+            },
+            {
+              "id": "812495366025506",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  151.214442,
+                  -33.857792
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An88ikqtajJUytYMsVaXrbLFJmAbnWJ5Mync60OTKEKIRed1kBfziHOUublaUUJeFOLXBtoP8C08TvTZ9A8oTccSsN_7jrCXI8HHbez_sm8FproNL84UTlrDpXn4O-c7NS7cwYbW35VdA6SAiyT2qg?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=BevXeXYPACKknLAdbVD3iA&_nc_oc=AdklxHAMudqHRXitZYVWOUJhKdpU7ZieqKmexRb46au2e8uB9wr6GxYd4HCsSJo0ups&ccb=10-5&oh=00_AfNN1kZo51fX9ohBp3ejV5EMY5dAd4Zzdm4BVCQRCjyheA&oe=687FA7CA&_nc_sid=201bca"
+            },
+            {
+              "id": "3748904945220026",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  151.214667,
+                  -33.857714
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-rJzsHxxZbdOe2MUj3c_ATHzNFoSNEpufW6oks7OQ3FCn0gmlxIQlg7nlytG9UgCoy5qoHv8oovXLoyfr8Nuswn3hne4njPe3NFMXkjf_PK05jmIBg85qgNSz9fBcDDivorq_WsePWzEKJSufOOQ?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=BevXeXYPACKknLAdbVD3iA&_nc_oc=AdkQDjXt-uM7a1AbpALANwfPVuh742VO8xI--F5kfq1LCTwpw5DkFUQNGVdhOQ86kEc&ccb=10-5&oh=00_AfOUMBXvSIioJ1QVXBJnuCOCXf1ahIPFXLBb8eXmXhjPXw&oe=687FCC9A&_nc_sid=201bca"
+            },
+            {
+              "id": "790050451938626",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  151.21487,
+                  -33.857763
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An8ajvZnsoVfhvuXAZJ5U2wP0dbC5H4jVh77nF2u0gF7UAXhF6T7OQ08-iTL96fBmugzLoMfuTPG13nUK5w3-vhhK1RDr-5snRacROmZQiQoYjzHx8AbovoI6g8p5FhrCzBFt9sDB68_u6JEalTaPDM?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=BevXeXYPACKknLAdbVD3iA&_nc_oc=AdkuuWRR60pHQXj1tU1pyDyeDyTQf10P5aiQXSvPmXm2cuixw1O2uSvXaHXROpJi4a4&ccb=10-5&oh=00_AfOs1YmErBiCADVSMn5lZuj8wBTgmgcJWt3jaNqgwJE8DA&oe=687FAAB8&_nc_sid=201bca"
+            },
+            {
+              "id": "801966640754604",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  151.214705,
+                  -33.857705
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_d8-xvId3Bm_gZMGc8hMAYQJEPkzrRJTdPCareDeuXtYPK8yf8Ae5sv240vZ-KFflerWJl7f560sTd0IFuQWXbBTIWU9oCK_PRVhfbyRvjpkD4-PfwLCmz7dULJZAQTXRlEPO-TT5oU5cROgyepw?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=BevXeXYPACKknLAdbVD3iA&_nc_oc=Adk2z0IpnuxX7mnybgq_rMtJcDE3WaU3uaZ15pdSTEtpJk6ifM_cMjdzsffGRYzF7Wk&ccb=10-5&oh=00_AfM9SPAAwBJutKe_bGc6ohZlF-7_t5883xCsjMm_3k6LPw&oe=687FCE5C&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Red Square, Moscow",
+          "lat": 55.7539,
+          "lon": 37.6208
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "3187507071488246",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  37.6212564,
+                  55.7532458
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9nMhSdv3tE8OiCJD_h5IUHariNc-S25PCpXh8lefooyMTqwAMeopBXt0cAT027JJ95_2tjcdrN-DWNRyu4y0K12r0jxRJBAg299u9N21HuPN65F1HmAxVjciTX6Ic45zQDXB_OSRi12sd0piaCbg?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=vzIJ9R1DcUAxvFHeW1hxoA&_nc_oc=AdnjlFTqrbYNr4U1OCXbxTEp-0Ce4aUX5mBGArnJxMGNck7sY1CWZi-iw7OGO4NiKvo&ccb=10-5&oh=00_AfNH6u6CIzT0Z0Z58zeQ9uNXErR9ZV6Y0gezCPeeSDuR-w&oe=687FB857&_nc_sid=201bca"
+            },
+            {
+              "id": "4316401888399355",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  37.6207,
+                  55.754347216667
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_hXur5IpnQzCc1dMKA1-zw-jsd0GBcKlbWlPCeraj1ov3gwj2Lbly5KSMyDWjHydk1Lpvgrvm5iSEpAgaB4vchNtlvqBTo50kKjg3Gx6glbKr4DWV8STssCdmVtsJUIlfVvOOnnerXN9PZrco8WA?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=vzIJ9R1DcUAxvFHeW1hxoA&_nc_oc=AdmND-5bwWFL3nCjSPr0TCs_q_GH0WvKefitlc1dKdsg8xv8lq2zibPxD7I_QZyCmd8&ccb=10-5&oh=00_AfPwKRcRL4-PBjXni7vNutFT2ZevlbqP4X17q53yv7odMQ&oe=687FCBF6&_nc_sid=201bca"
+            },
+            {
+              "id": "3869136643205122",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  37.620583333333,
+                  55.754361116667
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-N_J8luh38IXJs1vA12orqWoP-zjVpG5BmWtCwwYW5w8MpEitJs1vBUecLfAgeg53nBYkXyBXIz63rV6RAmZVDhOFizCbQwZ6CPksyG3iPjBzLFJ5jKr-wB0ljWkMegAvhHyL3mFtMk38D67gb2w?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=vzIJ9R1DcUAxvFHeW1hxoA&_nc_oc=Adn0w2ATSw1_l-uDVPZKFZYguzmnUF2xkCATkEZMz16he3m92r59ORK0-YWJk2-V6s8&ccb=10-5&oh=00_AfPa8csUGdAPtuUO0jRI6iX7KDrnz0WN95M6FCtgXlYfRg&oe=687FB2DB&_nc_sid=201bca"
+            },
+            {
+              "id": "2884953778444563",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  37.620277783333,
+                  55.754652783333
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_c9bOl1t6HuYYrkWnikZnoQ2qcEb98V-U5z2VnXcJsO2x1Pf4T2dUiDXVJmYUYMBKIIGB0snsF5USjhg65bIJDac4VuXWwZ9kUQxfSrGrs67j02OynSuKF9k9G8yYho1uip3ikzJA43G-UtaEoTA?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=vzIJ9R1DcUAxvFHeW1hxoA&_nc_oc=AdlQ1JqYIfekMmnQa5L1Ag3TfPKIzOztvV9jCuUwhNg3Ba_iOgqrFKvNTd8oZept_cA&ccb=10-5&oh=00_AfPmrNjT5qBzck5Yo0sVvxKvFplojTFlGskLR9TbAl_CHw&oe=687FA016&_nc_sid=201bca"
+            },
+            {
+              "id": "5379275065465601",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  37.6198325,
+                  55.7539992
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_tvw0Zs3bsD5E5kywSU9a9RxNPD6eGsI3bge6Pz0WCO-gXwDXhAAdaOLbvwd6f8hvjfCkBJB7H7rFjY3kjRKApTDyJLm3r1t542c9MOlUq47j07VwTZW1ovXjZb_IWPgV_FDqO0aj_PcQLV10pkA?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=vzIJ9R1DcUAxvFHeW1hxoA&_nc_oc=AdljDbn3BjxSqlsfeRWkbCkncrRLVOapaXcI8aUfDAZ_v2Jbm09wmCVZGNTzzyr0Uus&ccb=10-5&oh=00_AfMkEgv5XShXUQQd98vFn12Yl75B8R5LTICmi_9CPvDQiQ&oe=687FD377&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Pyramids of Giza",
+          "lat": 29.9792,
+          "lon": 31.1342
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": false,
+          "error": "No images found in area"
+        },
+        "overall_success": false
+      },
+      {
+        "location": {
+          "name": "Machu Picchu, Peru",
+          "lat": -13.1631,
+          "lon": -72.545
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "1649189458600332",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -72.544645405726,
+                  -13.162578811451
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-y_t_iLY_CsylMIlvCpHH9o7Qd5yNwxMkwDXokHwpb3lauFEMRAo3_FO6ileKTw6GDCVZWlfS96EkVLav9EuuVJVoiRxAWc4pAtpAnTi2tQGE2vbbY8fJcTOoddgPn2jf1Todj9D25meSzpU4ow-A?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=dwjE3LfM9uNESYnhb1_MlQ&_nc_oc=AdlhNcPMeKKUHvMTId9VCjbG1LW7a-1s9FQvCKW45MND2g_6jF7r_FePP_9eI_Qa0oM&ccb=10-5&oh=00_AfMO4DzdqXyhPPIq0qZvT0es72makOoeoDEbL8dBd49oQQ&oe=687FA483&_nc_sid=201bca"
+            },
+            {
+              "id": "1464419467472916",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -72.545328920606,
+                  -13.162116219091
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_Nl4Uwl5NmbeK2lfbYV7yjf3XxS_vSommTropxBp2zDAQlseIFjBjDBM2q8FADVFqSF-Y1Xi8uMyY6k5aNi1FoZaXvJ12_Kz8t7CmXW0KqE6Gael2X1TeBo1g3mRw89cM_pH_zeaa84DiUdSCXbg?stp=s1024x512&edm=AOnQwmMEAAAA&_nc_gid=dwjE3LfM9uNESYnhb1_MlQ&_nc_oc=Adk8U3fHwi-D_HBRSu_ctxWXtAQYDDVeeP6ny4jU59V7AMivKodA70oZKwpLr8Q9AZA&ccb=10-5&oh=00_AfO2X5ifUHsuXKfKHvdpRYPJN4nEdTA-dMNXzN3Qd6jrfQ&oe=687FD6E8&_nc_sid=201bca"
+            },
+            {
+              "id": "2903387259880412",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -72.545220615308,
+                  -13.162132384692
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-ZU6GrEQY2fOwYkGkhP-UdckfEdKr_zAOJZEoCTLgJGaNAFJRVi8qSvXJD2oxUxPmaMB2uU1jGBxD8SGoB4LydPdvWrY2P7c8Wscw3hEXAECs65a8YqNw-x8bsnhbSC9s7Pt6CTJwvWFeNX7jsUQ?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=dwjE3LfM9uNESYnhb1_MlQ&_nc_oc=AdkXK1poReOQHU4uryscZdoovvySiAN1TRxleNoz6S7OgW_tCNm9IhSgmyNS5cFypJs&ccb=10-5&oh=00_AfPRLbd8AHvPweWeHz2h9EXIM-EyzxPQzDUKuzwU99ChCg&oe=687FBE2B&_nc_sid=201bca"
+            },
+            {
+              "id": "1525831554626914",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -72.544950437202,
+                  -13.16359399628
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-4VeFkgOkU2z3VYVsutArVqBTnQwdeUppTVpUfTzMzGryTdYY046QziAAjsyTO_qYV9YCZsINZXlAsMgDB1nVvW5ea69k9qO24p4QHwbycPcbegKEN0hLkZAVRckBrKsiVC3n7Pu4w_ZktLPSFgw?stp=s1024x512&edm=AOnQwmMEAAAA&_nc_gid=dwjE3LfM9uNESYnhb1_MlQ&_nc_oc=AdlFCmCj6c5y5suKOcAEjkuYQ1k9FtIL2x45EZglqcJLI9uCjF2YaM94JB4L0OCtxeQ&ccb=10-5&oh=00_AfP23KsF1XaD9sqZQd4qKZv-vffU4Kfs-RGJWQ6XpEco9Q&oe=687FB9AC&_nc_sid=201bca"
+            },
+            {
+              "id": "2994154827529744",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -72.544809419753,
+                  -13.162587580247
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_FixOjbc9OWiX9_HGyCTb5PidvUpcnUZWEJr_uO-g0BkiBY3NxAYi5_WByFgXrYeowX8c6265NU7x4s_K7zw0bmpb1k4Vrg1tAn-UPiMT1sGUty29SzFK7nBfeklIES3KU11zP6bXAG1QO0a5DaQ?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=dwjE3LfM9uNESYnhb1_MlQ&_nc_oc=AdnE7PWbgg4z6lO_EBnrn_QFqBbktrXEQdSr7lyHViesfJ3TS0kcQODLppEexf1LyoE&ccb=10-5&oh=00_AfP8FDUbvvscLyvVNJgvCI0QwcmBP7mKV2MFtBHH-v6tOw&oe=687FCC2F&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      },
+      {
+        "location": {
+          "name": "Golden Gate Bridge",
+          "lat": 37.8199,
+          "lon": -122.4783
+        },
+        "nasa": {
+          "success": false,
+          "error": "HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmisconfiguration and was unable to complete\nyour request.</p>\n<p>Please contact the server administrator at \n webmaster@localhost to inform them of the time this error occurred,\n and the actions you performed just before this error.</p>\n<p>More information about this error may be available\nin the server error log.</p>\n<hr>\n<address>Apache/2.4.41 (Ubuntu) Server at ec2-3-85-171-185.compute-1.amazonaws.com Port 80</address>\n</body></html>\n"
+        },
+        "mapillary": {
+          "success": true,
+          "image_count": 5,
+          "images": [
+            {
+              "id": "1909717432725966",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -122.47852213542,
+                  37.819217936208
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An-UBuu1Cp3XavTCtNFf6qmhBLN7ePyemb1uATLYM_i9yHDAxaSQydOHq9DmTdQZx0m7_15HGnEdHho4pr9ASMCOfLj4SFFBnAvJaWjvgCBJldtIWz50OqVx4eiR9lzy7X2lQ4rRS-8qiBkk1NIs7wk?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=64z4Kbg_s7h-CV9uZ3-mdw&_nc_oc=AdmlZXb9xOZ2DY4YZVlhOQYRB7j3evbPIyJONFYbU5Pf2oDyL4cvfgxwp89GWwTHdSc&ccb=10-5&oh=00_AfNuFY9lRqKfDqpEM3mb4JcYuNapPcn4qIQwjWlvHSRqZQ&oe=687FD635&_nc_sid=201bca"
+            },
+            {
+              "id": "3717967314981660",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -122.47843117781,
+                  37.819579535853
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An_syJQGxtKqiS5PdisXFfuzrWOZXOmKwRAn4tJTtsBC9GtuRgh9ov6yvH11N6xDZYS5WZBj4zVeu0XaQHe9gSqDcK4QDMOzhvu-aOK-YZyE27lYCSOnHM_UYN08aOGsKHdXANxV4UpBszhKXZGQBFI?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=64z4Kbg_s7h-CV9uZ3-mdw&_nc_oc=AdnPg5SPZxu3FPYUeyvRCC5-TAw4eZeJgDOMWfsGlJu5tWp6ZxcFTSeBtR9FU3HeUso&ccb=10-5&oh=00_AfNiT6uUL9Q6U7VgL_Mi7wW7p2PNivX_Px7EfsxEebKW6w&oe=687FA407&_nc_sid=201bca"
+            },
+            {
+              "id": "3516679155098661",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -122.47855542099,
+                  37.820376753767
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9S3z2Fe_ecjn3Gc2EcT1CAhYs0B5hDFyuzDrGrre8uvGrdwNcm_9VFOpnNJ-JEsznE-BB-O3hFlCN1Wer9L3XRr0lJlmHyaUzWStbQRsPaQ3_haeScJ5KmTMmYRhOScPvoHz06DErlLrxii88R05M?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=64z4Kbg_s7h-CV9uZ3-mdw&_nc_oc=Adk7WuOq7DW-frxBcmvY1bhmYV_MO1TX9W66lAmPVOPvHP3LifsKLQ4IAPxYDrADGpU&ccb=10-5&oh=00_AfOnhbBuKCCbvtIYUdBFGK7cuky34nhNjks5Zpe1zT6QhA&oe=687FAC7A&_nc_sid=201bca"
+            },
+            {
+              "id": "3701743776723917",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -122.47847005208,
+                  37.819623209616
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An9SWsboGMTVUjpONPCBRG8U-kl9KcHiRJkHDgmiCL6XYNbGn16iue5DtqusEnGWcIXcMB_D5W6JDgyuUcryF9nAh4WTMnD3CsLrqL79VyFj56Zqn-_tN3dB0JwcnF6CTH5KDaQEs1cLDdyV-0jFdw?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=64z4Kbg_s7h-CV9uZ3-mdw&_nc_oc=AdlEsCYeHdn7mhVdWCeLauu6I_swuMKjEyi_VSxWGvljEkLoSPRU1K_TwyYuItVAdSs&ccb=10-5&oh=00_AfO18MT9_fMOx3qKj7ttpH8X3cALZL-SLRcy93JeIGTr1w&oe=687FD1F0&_nc_sid=201bca"
+            },
+            {
+              "id": "2550401725106628",
+              "geometry": {
+                "type": "Point",
+                "coordinates": [
+                  -122.47876305807,
+                  37.820526130248
+                ]
+              },
+              "thumb_1024_url": "https://scontent-iad3-2.xx.fbcdn.net/m1/v/t6/An8zx_-kzep5BQyqeFNJZol-z4CMHM8pX0bvtzomWpsK_DvbNxv_jxf63vSTN1CSQhrnFysr9WM2qPH6fmxDMSTg2WXG4U-6Y_Sv9v8UzbUHQl1uK91kR-vU5NZVKJHbY3kFxsSQg--qhAPMWTlt0g?stp=s1024x576&edm=AOnQwmMEAAAA&_nc_gid=64z4Kbg_s7h-CV9uZ3-mdw&_nc_oc=AdnFpudLLwmaRJczDG6L1xiRUAiIGxLoyjSXbD9Xga0iFz7QHvXN1mdDsP6t1kEq6IM&ccb=10-5&oh=00_AfOsQ0lfjKIynPd-d7_yDk7IzE0wuF8xYFb7WlbcjTqESQ&oe=687FB132&_nc_sid=201bca"
+            }
+          ]
+        },
+        "overall_success": true
+      }
+    ]
+  },
+  "api_configuration": {
+    "nasa_earth_imagery": {
+      "base_url": "https://api.nasa.gov/planetary/earth/imagery",
+      "api_key": "DEMO_KEY (get your own at api.nasa.gov)",
+      "rate_limits": "No strict limits for reasonable use",
+      "cost": "FREE",
+      "image_formats": [
+        "JPEG",
+        "PNG"
+      ],
+      "max_resolution": "512x512 (demo key), higher with registered key"
+    },
+    "mapillary": {
+      "base_url": "https://graph.mapillary.com/images",
+      "access_token": "Public token included",
+      "rate_limits": "Reasonable use policy",
+      "cost": "FREE",
+      "image_formats": [
+        "JPEG"
+      ],
+      "resolutions": [
+        "thumb_256_url",
+        "thumb_1024_url",
+        "thumb_2048_url"
+      ]
+    }
+  },
+  "unity_integration": {
+    "required_packages": [
+      "Newtonsoft.Json (for API responses)",
+      "DOTween (for animations)",
+      "TextMeshPro (for UI)"
+    ],
+    "scripts_included": [
+      "FreeImageryManager.cs",
+      "FreeRevealSequenceManager.cs",
+      "WeatherAPIManager.cs (already implemented)"
+    ],
+    "features": [
+      "NASA satellite imagery integration",
+      "Mapillary street-level photos",
+      "Dramatic zoom reveal sequence",
+      "Image caching system",
+      "Error handling and fallbacks",
+      "Mobile optimization"
+    ]
+  },
+  "cost_comparison": {
+    "free_alternative": {
+      "setup_cost": "$0",
+      "monthly_cost": "$0",
+      "per_request_cost": "$0",
+      "scaling_cost": "$0"
+    },
+    "cesium_maptiler": {
+      "setup_cost": "$0",
+      "monthly_cost": "$49-$499+ (depending on usage)",
+      "per_request_cost": "$0.001-$0.01",
+      "scaling_cost": "Increases with users"
+    },
+    "savings_potential": "100% cost reduction while maintaining quality"
+  }
+}

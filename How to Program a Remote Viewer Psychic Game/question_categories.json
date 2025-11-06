@@ -1,0 +1,122 @@
+{
+  "shapes": {
+    "description": "Geometric and structural forms",
+    "weight": 1.0,
+    "isSubjective": false,
+    "options": [
+      "Angular/Sharp",
+      "Curved/Rounded",
+      "Linear/Straight",
+      "Irregular/Organic"
+    ],
+    "questionText": "What geometric or structural impression do you sense?"
+  },
+  "temperatures": {
+    "description": "Thermal impressions and climate",
+    "weight": 1.0,
+    "isSubjective": false,
+    "options": [
+      "Very Cold",
+      "Cool",
+      "Warm",
+      "Very Hot"
+    ],
+    "questionText": "What temperature or climate impression do you perceive?"
+  },
+  "textures": {
+    "description": "Surface and material impressions",
+    "weight": 1.0,
+    "isSubjective": true,
+    "options": [
+      "Smooth/Polished",
+      "Rough/Coarse",
+      "Soft/Yielding",
+      "Hard/Solid"
+    ],
+    "questionText": "What surface or texture impression comes to you?"
+  },
+  "feelings": {
+    "description": "Emotional and atmospheric impressions",
+    "weight": 1.2,
+    "isSubjective": true,
+    "options": [
+      "Peaceful/Calm",
+      "Energetic/Busy",
+      "Mysterious/Unknown",
+      "Tense/Uncomfortable"
+    ],
+    "questionText": "What emotional or atmospheric feeling do you sense?"
+  },
+  "colors": {
+    "description": "Dominant color impressions",
+    "weight": 0.8,
+    "isSubjective": true,
+    "options": [
+      "Earth Tones (Brown/Tan)",
+      "Cool Colors (Blue/Green)",
+      "Warm Colors (Red/Orange)",
+      "Neutral (Gray/White)"
+    ],
+    "questionText": "What color impression is strongest?"
+  },
+  "sounds": {
+    "description": "Auditory impressions and noise levels",
+    "weight": 1.0,
+    "isSubjective": true,
+    "options": [
+      "Very Quiet/Silent",
+      "Natural Sounds",
+      "Human Activity",
+      "Mechanical/Urban Noise"
+    ],
+    "questionText": "What auditory or sound impression do you perceive?"
+  },
+  "movement": {
+    "description": "Motion and activity levels",
+    "weight": 1.0,
+    "isSubjective": false,
+    "options": [
+      "Static/Still",
+      "Gentle Movement",
+      "Active/Busy",
+      "Chaotic/Turbulent"
+    ],
+    "questionText": "What sense of movement or activity do you feel?"
+  },
+  "scale": {
+    "description": "Size and magnitude impressions",
+    "weight": 1.0,
+    "isSubjective": false,
+    "options": [
+      "Intimate/Small",
+      "Human Scale",
+      "Large/Imposing",
+      "Vast/Overwhelming"
+    ],
+    "questionText": "What impression of size or scale do you sense?"
+  },
+  "materials": {
+    "description": "Substance and composition impressions",
+    "weight": 1.0,
+    "isSubjective": false,
+    "options": [
+      "Natural/Organic",
+      "Stone/Mineral",
+      "Metal/Manufactured",
+      "Water/Liquid"
+    ],
+    "questionText": "What material or substance impression do you perceive?"
+  },
+  "time_period": {
+    "description": "Historical or temporal impressions",
+    "weight": 0.9,
+    "isSubjective": true,
+    "options": [
+      "Ancient/Historical",
+      "Traditional/Old",
+      "Modern/Contemporary",
+      "Futuristic/New"
+    ],
+    "questionText": "What temporal or historical impression do you sense?"
+  }
+}

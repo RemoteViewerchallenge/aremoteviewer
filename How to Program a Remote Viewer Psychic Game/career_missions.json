@@ -1,0 +1,954 @@
+{
+  "psychic_detective": [
+    {
+      "id": 1,
+      "title": "Missing Person: Sarah Chen",
+      "description": "A 28-year-old person disappeared in Pacific Northwest. Use remote viewing to determine their location.",
+      "difficulty": "Beginner",
+      "target_category": "missing_person",
+      "target_country": "USA",
+      "required_accuracy": 60,
+      "time_limit": 300,
+      "experience_reward": 100,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Sarah Chen is located",
+        "parameters": {
+          "person_name": "Sarah Chen",
+          "age": 28,
+          "last_known_location": "Pacific Northwest",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Missing Person: Miguel Rodriguez",
+      "description": "A 34-year-old person disappeared in Arizona Desert. Use remote viewing to determine their location.",
+      "difficulty": "Beginner",
+      "target_category": "missing_person",
+      "target_country": "USA",
+      "required_accuracy": 63,
+      "time_limit": 330,
+      "experience_reward": 125,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Miguel Rodriguez is located",
+        "parameters": {
+          "person_name": "Miguel Rodriguez",
+          "age": 34,
+          "last_known_location": "Arizona Desert",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Missing Person: Emma Thompson",
+      "description": "A 22-year-old person disappeared in Scottish Highlands. Use remote viewing to determine their location.",
+      "difficulty": "Beginner",
+      "target_category": "missing_person",
+      "target_country": "UK",
+      "required_accuracy": 66,
+      "time_limit": 360,
+      "experience_reward": 150,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Emma Thompson is located",
+        "parameters": {
+          "person_name": "Emma Thompson",
+          "age": 22,
+          "last_known_location": "Scottish Highlands",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "Missing Person: Yuki Tanaka",
+      "description": "A 19-year-old person disappeared in Mount Fuji Area. Use remote viewing to determine their location.",
+      "difficulty": "Intermediate",
+      "target_category": "missing_person",
+      "target_country": "Japan",
+      "required_accuracy": 69,
+      "time_limit": 390,
+      "experience_reward": 175,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Yuki Tanaka is located",
+        "parameters": {
+          "person_name": "Yuki Tanaka",
+          "age": 19,
+          "last_known_location": "Mount Fuji Area",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Missing Person: Lars Andersen",
+      "description": "A 45-year-old person disappeared in Norwegian Fjords. Use remote viewing to determine their location.",
+      "difficulty": "Intermediate",
+      "target_category": "missing_person",
+      "target_country": "Norway",
+      "required_accuracy": 72,
+      "time_limit": 420,
+      "experience_reward": 200,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Lars Andersen is located",
+        "parameters": {
+          "person_name": "Lars Andersen",
+          "age": 45,
+          "last_known_location": "Norwegian Fjords",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Missing Person: Maria Santos",
+      "description": "A 31-year-old person disappeared in Amazon Rainforest. Use remote viewing to determine their location.",
+      "difficulty": "Intermediate",
+      "target_category": "missing_person",
+      "target_country": "Brazil",
+      "required_accuracy": 75,
+      "time_limit": 450,
+      "experience_reward": 225,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Maria Santos is located",
+        "parameters": {
+          "person_name": "Maria Santos",
+          "age": 31,
+          "last_known_location": "Amazon Rainforest",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Missing Person: David Kim",
+      "description": "A 26-year-old person disappeared in Korean Mountains. Use remote viewing to determine their location.",
+      "difficulty": "Intermediate",
+      "target_category": "missing_person",
+      "target_country": "South Korea",
+      "required_accuracy": 78,
+      "time_limit": 480,
+      "experience_reward": 250,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where David Kim is located",
+        "parameters": {
+          "person_name": "David Kim",
+          "age": 26,
+          "last_known_location": "Korean Mountains",
+          "case_type": "missing_person"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Missing Person: Anna Petrov",
+      "description": "A 29-year-old person disappeared in Siberian Wilderness. Use remote viewing to determine their location.",
+      "difficulty": "Intermediate",
+      "target_category": "missing_person",
+      "target_country": "Russia",
+      "required_accuracy": 81,
+      "time_limit": 510,
+      "experience_reward": 275,
+      "objective": {
+        "type": "locate_person",
+        "description": "Determine the general area where Anna Petrov is located",
+        "parameters": {
+          "person_name": "Anna Petrov",
+          "age": 29,
+          "last_known_location": "Siberian Wilderness",
+          "case_type": "missing_person"
+        }
+      }
+    }
+  ],
+  "corporate_psychic": [
+    {
+      "id": 100,
+      "title": "Resource Survey: North Sea Oil Fields",
+      "description": "Use remote viewing to assess oil potential in North Sea Oil Fields.",
+      "difficulty": "Intermediate",
+      "target_category": "natural_resources",
+      "target_country": "Norway",
+      "required_accuracy": 75,
+      "time_limit": 600,
+      "experience_reward": 300,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high oil potential",
+        "parameters": {
+          "resource_type": "oil",
+          "latitude": 56.0,
+          "longitude": 3.0,
+          "region": "North Sea Oil Fields"
+        }
+      }
+    },
+    {
+      "id": 101,
+      "title": "Resource Survey: Australian Outback",
+      "description": "Use remote viewing to assess rare_earth potential in Australian Outback.",
+      "difficulty": "Intermediate",
+      "target_category": "natural_resources",
+      "target_country": "Australia",
+      "required_accuracy": 77,
+      "time_limit": 660,
+      "experience_reward": 350,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high rare_earth potential",
+        "parameters": {
+          "resource_type": "rare_earth",
+          "latitude": -25.0,
+          "longitude": 135.0,
+          "region": "Australian Outback"
+        }
+      }
+    },
+    {
+      "id": 102,
+      "title": "Resource Survey: Canadian Oil Sands",
+      "description": "Use remote viewing to assess oil potential in Canadian Oil Sands.",
+      "difficulty": "Intermediate",
+      "target_category": "natural_resources",
+      "target_country": "Canada",
+      "required_accuracy": 79,
+      "time_limit": 720,
+      "experience_reward": 400,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high oil potential",
+        "parameters": {
+          "resource_type": "oil",
+          "latitude": 57.0,
+          "longitude": -111.0,
+          "region": "Canadian Oil Sands"
+        }
+      }
+    },
+    {
+      "id": 103,
+      "title": "Resource Survey: Chilean Copper Mines",
+      "description": "Use remote viewing to assess copper potential in Chilean Copper Mines.",
+      "difficulty": "Intermediate",
+      "target_category": "natural_resources",
+      "target_country": "Chile",
+      "required_accuracy": 81,
+      "time_limit": 780,
+      "experience_reward": 450,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high copper potential",
+        "parameters": {
+          "resource_type": "copper",
+          "latitude": -24.0,
+          "longitude": -69.0,
+          "region": "Chilean Copper Mines"
+        }
+      }
+    },
+    {
+      "id": 104,
+      "title": "Resource Survey: Congo Diamond Fields",
+      "description": "Use remote viewing to assess diamonds potential in Congo Diamond Fields.",
+      "difficulty": "Advanced",
+      "target_category": "natural_resources",
+      "target_country": "DRC",
+      "required_accuracy": 83,
+      "time_limit": 840,
+      "experience_reward": 500,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high diamonds potential",
+        "parameters": {
+          "resource_type": "diamonds",
+          "latitude": -4.0,
+          "longitude": 21.0,
+          "region": "Congo Diamond Fields"
+        }
+      }
+    },
+    {
+      "id": 105,
+      "title": "Resource Survey: Siberian Gas Fields",
+      "description": "Use remote viewing to assess natural_gas potential in Siberian Gas Fields.",
+      "difficulty": "Advanced",
+      "target_category": "natural_resources",
+      "target_country": "Russia",
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 550,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high natural_gas potential",
+        "parameters": {
+          "resource_type": "natural_gas",
+          "latitude": 65.0,
+          "longitude": 75.0,
+          "region": "Siberian Gas Fields"
+        }
+      }
+    },
+    {
+      "id": 106,
+      "title": "Resource Survey: Brazilian Iron Ore",
+      "description": "Use remote viewing to assess iron_ore potential in Brazilian Iron Ore.",
+      "difficulty": "Advanced",
+      "target_category": "natural_resources",
+      "target_country": "Brazil",
+      "required_accuracy": 87,
+      "time_limit": 960,
+      "experience_reward": 600,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high iron_ore potential",
+        "parameters": {
+          "resource_type": "iron_ore",
+          "latitude": -20.0,
+          "longitude": -44.0,
+          "region": "Brazilian Iron Ore"
+        }
+      }
+    },
+    {
+      "id": 107,
+      "title": "Resource Survey: South African Gold",
+      "description": "Use remote viewing to assess gold potential in South African Gold.",
+      "difficulty": "Advanced",
+      "target_category": "natural_resources",
+      "target_country": "South Africa",
+      "required_accuracy": 89,
+      "time_limit": 1020,
+      "experience_reward": 650,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Locate areas with high gold potential",
+        "parameters": {
+          "resource_type": "gold",
+          "latitude": -26.0,
+          "longitude": 28.0,
+          "region": "South African Gold"
+        }
+      }
+    }
+  ],
+  "psychic_spy": [
+    {
+      "id": 200,
+      "title": "Intelligence Assessment: 612nd Guards ZPK HQ (64N6 EW site & bunker) - Glag...",
+      "description": "Conduct remote viewing of 612nd Guards ZPK HQ (64N6 EW site & bunker) - Glag... to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 2882,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at 612nd Guards ZPK HQ (64N6 EW site & bunker) - Glag...",
+        "parameters": {
+          "target_id": 2882,
+          "latitude": 55.48123360148226,
+          "longitude": 37.03452888858843,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 201,
+      "title": "Intelligence Assessment: fmr 6th site - Hvardiyske",
+      "description": "Conduct remote viewing of fmr 6th site - Hvardiyske to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 283,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at fmr 6th site - Hvardiyske",
+        "parameters": {
+          "target_id": 283,
+          "latitude": 45.13610365500538,
+          "longitude": 33.90932215100929,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 202,
+      "title": "Facility Reconnaissance: Traning base of the Institute of the MVD - Voronez...",
+      "description": "Remote view the military installation at Traning base of the Institute of the MVD - Voronez... to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 3814,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at Traning base of the Institute of the MVD - Voronez...",
+        "parameters": {
+          "target_id": 3814,
+          "latitude": 51.63182758709079,
+          "longitude": 39.07758090730131,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 203,
+      "title": "Intelligence Assessment: Vehicle Storage - Severomorsk",
+      "description": "Conduct remote viewing of Vehicle Storage - Severomorsk to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 3536,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at Vehicle Storage - Severomorsk",
+        "parameters": {
+          "target_id": 3536,
+          "latitude": 69.05997614056277,
+          "longitude": 33.3982787870972,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 204,
+      "title": "Facility Reconnaissance: fmr. Kabalovka THICK EIGHT",
+      "description": "Remote view the military installation at fmr. Kabalovka THICK EIGHT to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 448,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at fmr. Kabalovka THICK EIGHT",
+        "parameters": {
+          "target_id": 448,
+          "latitude": 60.05026374781276,
+          "longitude": 30.23355616802735,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 205,
+      "title": "Facility Reconnaissance: /B 4th Separate Submarine Brigade",
+      "description": "Remote view the military installation at /B 4th Separate Submarine Brigade to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 603,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at /B 4th Separate Submarine Brigade",
+        "parameters": {
+          "target_id": 603,
+          "latitude": 44.71638756085738,
+          "longitude": 37.83145855062946,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 206,
+      "title": "Facility Reconnaissance: Nizhny Novgorod Academy of MVD , branch in Perm",
+      "description": "Remote view the military installation at Nizhny Novgorod Academy of MVD , branch in Perm to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 3794,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at Nizhny Novgorod Academy of MVD , branch in Perm",
+        "parameters": {
+          "target_id": 3794,
+          "latitude": 58.09622845613688,
+          "longitude": 56.3933228656929,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 207,
+      "title": "Facility Reconnaissance: Missile and Ammo Arsenal - Belbek AB",
+      "description": "Remote view the military installation at Missile and Ammo Arsenal - Belbek AB to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 539,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at Missile and Ammo Arsenal - Belbek AB",
+        "parameters": {
+          "target_id": 539,
+          "latitude": 44.66429688834491,
+          "longitude": 33.59384321741936,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 208,
+      "title": "Facility Reconnaissance: 167th Material and Technical Support Base",
+      "description": "Remote view the military installation at 167th Material and Technical Support Base to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 1164,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at 167th Material and Technical Support Base",
+        "parameters": {
+          "target_id": 1164,
+          "latitude": 54.73150979071313,
+          "longitude": 20.53382547427126,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 209,
+      "title": "Facility Reconnaissance: 1962th Engineer Troops Storage Base - Golovlyovo",
+      "description": "Remote view the military installation at 1962th Engineer Troops Storage Base - Golovlyovo to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 1461,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at 1962th Engineer Troops Storage Base - Golovlyovo",
+        "parameters": {
+          "target_id": 1461,
+          "latitude": 53.22829006745308,
+          "longitude": 36.43836755812218,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 210,
+      "title": "Intelligence Assessment: Fuel Depo - Hvardiyske",
+      "description": "Conduct remote viewing of Fuel Depo - Hvardiyske to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 645,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at Fuel Depo - Hvardiyske",
+        "parameters": {
+          "target_id": 645,
+          "latitude": 45.11375682572281,
+          "longitude": 33.99189286567255,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 211,
+      "title": "Intelligence Assessment: 6415th Medical Equipment Storage Base - Vologda",
+      "description": "Conduct remote viewing of 6415th Medical Equipment Storage Base - Vologda to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 1392,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at 6415th Medical Equipment Storage Base - Vologda",
+        "parameters": {
+          "target_id": 1392,
+          "latitude": 59.25433195692303,
+          "longitude": 39.90797658035439,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 212,
+      "title": "Intelligence Assessment: AB Severomorsk-1",
+      "description": "Conduct remote viewing of AB Severomorsk-1 to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 3431,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at AB Severomorsk-1",
+        "parameters": {
+          "target_id": 3431,
+          "latitude": 69.03171944444445,
+          "longitude": 33.42102777777778,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 213,
+      "title": "Strategic Analysis: 7021st BHiRVT - Ussuriysk",
+      "description": "Use remote viewing to analyze the strategic significance of 7021st BHiRVT - Ussuriysk in regional defense.",
+      "difficulty": "Master",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 1975,
+      "required_accuracy": 90,
+      "time_limit": 1500,
+      "experience_reward": 750,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Analyze the military installation at 7021st BHiRVT - Ussuriysk",
+        "parameters": {
+          "target_id": 1975,
+          "latitude": 43.83870795344745,
+          "longitude": 132.0003858561598,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 214,
+      "title": "Intelligence Assessment: Single Bay Garage (9)",
+      "description": "Conduct remote viewing of Single Bay Garage (9) to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 2371,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at Single Bay Garage (9)",
+        "parameters": {
+          "target_id": 2371,
+          "latitude": 53.31194106013697,
+          "longitude": 84.5094265849026,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 215,
+      "title": "Facility Reconnaissance: 3-4 35I",
+      "description": "Remote view the military installation at 3-4 35I to gather intelligence on personnel and equipment.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 2076,
+      "required_accuracy": 80,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Analyze the military installation at 3-4 35I",
+        "parameters": {
+          "target_id": 2076,
+          "latitude": 53.91477769750471,
+          "longitude": 35.80362223356174,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 216,
+      "title": "Strategic Analysis: /B 5th Anti-Aircraft Missile Brigade - Gorelovo",
+      "description": "Use remote viewing to analyze the strategic significance of /B 5th Anti-Aircraft Missile Brigade - Gorelovo in regional defense.",
+      "difficulty": "Master",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 1288,
+      "required_accuracy": 90,
+      "time_limit": 1500,
+      "experience_reward": 750,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Analyze the military installation at /B 5th Anti-Aircraft Missile Brigade - Gorelovo",
+        "parameters": {
+          "target_id": 1288,
+          "latitude": 59.77733713020302,
+          "longitude": 30.09557141055621,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 217,
+      "title": "Strategic Analysis: 1501th Repair and Technical Base / Vypolzovo Maint...",
+      "description": "Use remote viewing to analyze the strategic significance of 1501th Repair and Technical Base / Vypolzovo Maint... in regional defense.",
+      "difficulty": "Master",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 2016,
+      "required_accuracy": 90,
+      "time_limit": 1500,
+      "experience_reward": 750,
+      "objective": {
+        "type": "identify_facility",
+        "description": "Analyze the military installation at 1501th Repair and Technical Base / Vypolzovo Maint...",
+        "parameters": {
+          "target_id": 2016,
+          "latitude": 57.86901156250836,
+          "longitude": 33.59442029446071,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 218,
+      "title": "Intelligence Assessment: 626th Missile Regiment",
+      "description": "Conduct remote viewing of 626th Missile Regiment to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 2150,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at 626th Missile Regiment",
+        "parameters": {
+          "target_id": 2150,
+          "latitude": 51.71458527150523,
+          "longitude": 45.23132429040341,
+          "classification": "military_intelligence"
+        }
+      }
+    },
+    {
+      "id": 219,
+      "title": "Intelligence Assessment: Privolzhsky State Ammunition Proving Ground",
+      "description": "Conduct remote viewing of Privolzhsky State Ammunition Proving Ground to assess military capabilities and strategic importance.",
+      "difficulty": "Expert",
+      "target_category": "military_base",
+      "target_country": "Russia",
+      "target_id": 4197,
+      "required_accuracy": 85,
+      "time_limit": 900,
+      "experience_reward": 500,
+      "objective": {
+        "type": "assess_threat",
+        "description": "Analyze the military installation at Privolzhsky State Ammunition Proving Ground",
+        "parameters": {
+          "target_id": 4197,
+          "latitude": 52.93662685413389,
+          "longitude": 49.84023534032183,
+          "classification": "military_intelligence"
+        }
+      }
+    }
+  ],
+  "psychic_astronaut": [
+    {
+      "id": 300,
+      "title": "Space Survey: Mars Rover Site Alpha",
+      "description": "Use remote viewing to explore Mars Rover Site Alpha on Mars for scientific purposes.",
+      "difficulty": "Intermediate",
+      "target_category": "space_exploration",
+      "target_country": "Mars",
+      "required_accuracy": 60,
+      "time_limit": 1200,
+      "experience_reward": 600,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Mars Rover Site Alpha",
+        "parameters": {
+          "celestial_body": "Mars",
+          "latitude": -14.6,
+          "longitude": 175.9,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 301,
+      "title": "Space Survey: Lunar South Pole",
+      "description": "Use remote viewing to explore Lunar South Pole on Moon for scientific purposes.",
+      "difficulty": "Intermediate",
+      "target_category": "space_exploration",
+      "target_country": "Moon",
+      "required_accuracy": 65,
+      "time_limit": 1500,
+      "experience_reward": 700,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Lunar South Pole",
+        "parameters": {
+          "celestial_body": "Moon",
+          "latitude": -89.0,
+          "longitude": 0.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 302,
+      "title": "Space Survey: Europa Ice Sheets",
+      "description": "Use remote viewing to explore Europa Ice Sheets on Europa for scientific purposes.",
+      "difficulty": "Advanced",
+      "target_category": "space_exploration",
+      "target_country": "Europa",
+      "required_accuracy": 70,
+      "time_limit": 1800,
+      "experience_reward": 800,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Europa Ice Sheets",
+        "parameters": {
+          "celestial_body": "Europa",
+          "latitude": 0.0,
+          "longitude": 180.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 303,
+      "title": "Space Survey: Titan Methane Lakes",
+      "description": "Use remote viewing to explore Titan Methane Lakes on Titan for scientific purposes.",
+      "difficulty": "Advanced",
+      "target_category": "space_exploration",
+      "target_country": "Titan",
+      "required_accuracy": 75,
+      "time_limit": 2100,
+      "experience_reward": 900,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Titan Methane Lakes",
+        "parameters": {
+          "celestial_body": "Titan",
+          "latitude": 70.0,
+          "longitude": 183.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 304,
+      "title": "Space Survey: Kepler-442b Surface",
+      "description": "Use remote viewing to explore Kepler-442b Surface on Kepler-442b for scientific purposes.",
+      "difficulty": "Expert",
+      "target_category": "space_exploration",
+      "target_country": "Kepler-442b",
+      "required_accuracy": 80,
+      "time_limit": 2400,
+      "experience_reward": 1000,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Kepler-442b Surface",
+        "parameters": {
+          "celestial_body": "Kepler-442b",
+          "latitude": 0.0,
+          "longitude": 0.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 305,
+      "title": "Space Survey: International Space Station",
+      "description": "Use remote viewing to explore International Space Station on Earth Orbit for scientific purposes.",
+      "difficulty": "Expert",
+      "target_category": "space_exploration",
+      "target_country": "Earth Orbit",
+      "required_accuracy": 85,
+      "time_limit": 2700,
+      "experience_reward": 1100,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at International Space Station",
+        "parameters": {
+          "celestial_body": "Earth Orbit",
+          "latitude": 0.0,
+          "longitude": 0.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 306,
+      "title": "Space Survey: Asteroid Belt Mining Site",
+      "description": "Use remote viewing to explore Asteroid Belt Mining Site on Ceres for scientific purposes.",
+      "difficulty": "Master",
+      "target_category": "space_exploration",
+      "target_country": "Ceres",
+      "required_accuracy": 90,
+      "time_limit": 3000,
+      "experience_reward": 1200,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Asteroid Belt Mining Site",
+        "parameters": {
+          "celestial_body": "Ceres",
+          "latitude": 0.0,
+          "longitude": 90.0,
+          "mission_type": "exploration"
+        }
+      }
+    },
+    {
+      "id": 307,
+      "title": "Space Survey: Proxima Centauri b",
+      "description": "Use remote viewing to explore Proxima Centauri b on Proxima b for scientific purposes.",
+      "difficulty": "Master",
+      "target_category": "space_exploration",
+      "target_country": "Proxima b",
+      "required_accuracy": 95,
+      "time_limit": 3300,
+      "experience_reward": 1300,
+      "objective": {
+        "type": "gather_intel",
+        "description": "Explore and analyze conditions at Proxima Centauri b",
+        "parameters": {
+          "celestial_body": "Proxima b",
+          "latitude": 0.0,
+          "longitude": 0.0,
+          "mission_type": "exploration"
+        }
+      }
+    }
+  ]
+}

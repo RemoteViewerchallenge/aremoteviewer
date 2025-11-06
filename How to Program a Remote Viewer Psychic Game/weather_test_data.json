@@ -1,0 +1,248 @@
+{
+  "test_timestamp": "2025-06-21T15:39:29.696072",
+  "api_tested": "Open-Meteo",
+  "total_locations": 8,
+  "successful_requests": 8,
+  "weather_data": [
+    {
+      "location": "Paris, France",
+      "latitude": 48.86,
+      "longitude": 2.3599997,
+      "timezone": "Europe/Paris",
+      "current_weather": {
+        "temperature": 31.8,
+        "windspeed": 9.4,
+        "winddirection": 94,
+        "weathercode": 1,
+        "weather_description": "Mainly clear",
+        "time": "2025-06-21T21:30"
+      },
+      "additional_data": {
+        "humidity": 46,
+        "precipitation": 0.0,
+        "cloudcover": 0,
+        "visibility": 75220.0,
+        "surface_pressure": 1016.8
+      },
+      "game_descriptors": {
+        "temperature_category": "Hot",
+        "wind_category": "Moderate breeze",
+        "cloud_category": "Clear",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "E",
+        "weather_description": "Mainly clear",
+        "atmospheric_summary": "Hot, Clear"
+      }
+    },
+    {
+      "location": "Tokyo, Japan",
+      "latitude": 35.7,
+      "longitude": 139.625,
+      "timezone": "Asia/Tokyo",
+      "current_weather": {
+        "temperature": 22.8,
+        "windspeed": 9.1,
+        "winddirection": 187,
+        "weathercode": 2,
+        "weather_description": "Partly cloudy",
+        "time": "2025-06-22T04:30"
+      },
+      "additional_data": {
+        "humidity": 83,
+        "precipitation": 0.0,
+        "cloudcover": 11,
+        "visibility": 24140.0,
+        "surface_pressure": 1005.3
+      },
+      "game_descriptors": {
+        "temperature_category": "Warm",
+        "wind_category": "Moderate breeze",
+        "cloud_category": "Clear",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "S",
+        "weather_description": "Partly cloudy",
+        "atmospheric_summary": "Warm, Clear"
+      }
+    },
+    {
+      "location": "New York, USA",
+      "latitude": 40.710335,
+      "longitude": -73.99309,
+      "timezone": "America/New_York",
+      "current_weather": {
+        "temperature": 31.6,
+        "windspeed": 14.6,
+        "winddirection": 190,
+        "weathercode": 3,
+        "weather_description": "Overcast",
+        "time": "2025-06-21T15:30"
+      },
+      "additional_data": {
+        "humidity": 53,
+        "precipitation": 0.0,
+        "cloudcover": 1,
+        "visibility": 34400.0,
+        "surface_pressure": 1012.2
+      },
+      "game_descriptors": {
+        "temperature_category": "Hot",
+        "wind_category": "Strong breeze",
+        "cloud_category": "Clear",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "S",
+        "weather_description": "Overcast",
+        "atmospheric_summary": "Hot, Clear"
+      }
+    },
+    {
+      "location": "Sydney, Australia",
+      "latitude": -33.75,
+      "longitude": 151.125,
+      "timezone": "Australia/Sydney",
+      "current_weather": {
+        "temperature": 4.2,
+        "windspeed": 2.1,
+        "winddirection": 31,
+        "weathercode": 45,
+        "weather_description": "Fog",
+        "time": "2025-06-22T05:30"
+      },
+      "additional_data": {
+        "humidity": 100,
+        "precipitation": 0.0,
+        "cloudcover": 100,
+        "visibility": 24140.0,
+        "surface_pressure": 1019.0
+      },
+      "game_descriptors": {
+        "temperature_category": "Cold",
+        "wind_category": "Light breeze",
+        "cloud_category": "Overcast",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "NNE",
+        "weather_description": "Fog",
+        "atmospheric_summary": "Cold, Overcast"
+      }
+    },
+    {
+      "location": "Moscow, Russia",
+      "latitude": 55.75,
+      "longitude": 37.625,
+      "timezone": "Europe/Moscow",
+      "current_weather": {
+        "temperature": 12.9,
+        "windspeed": 3.2,
+        "winddirection": 270,
+        "weathercode": 0,
+        "weather_description": "Clear sky",
+        "time": "2025-06-21T22:30"
+      },
+      "additional_data": {
+        "humidity": 90,
+        "precipitation": 0.1,
+        "cloudcover": 100,
+        "visibility": 10540.0,
+        "surface_pressure": 985.8
+      },
+      "game_descriptors": {
+        "temperature_category": "Cool",
+        "wind_category": "Light breeze",
+        "cloud_category": "Overcast",
+        "precipitation_category": "Light precipitation",
+        "wind_direction": "W",
+        "weather_description": "Clear sky",
+        "atmospheric_summary": "Cool, Overcast"
+      }
+    },
+    {
+      "location": "Cairo, Egypt",
+      "latitude": 30.0625,
+      "longitude": 31.25,
+      "timezone": "Africa/Cairo",
+      "current_weather": {
+        "temperature": 27.6,
+        "windspeed": 9.4,
+        "winddirection": 337,
+        "weathercode": 0,
+        "weather_description": "Clear sky",
+        "time": "2025-06-21T22:30"
+      },
+      "additional_data": {
+        "humidity": 57,
+        "precipitation": 0.0,
+        "cloudcover": 0,
+        "visibility": 67760.0,
+        "surface_pressure": 1009.5
+      },
+      "game_descriptors": {
+        "temperature_category": "Warm",
+        "wind_category": "Moderate breeze",
+        "cloud_category": "Clear",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "NNW",
+        "weather_description": "Clear sky",
+        "atmospheric_summary": "Warm, Clear"
+      }
+    },
+    {
+      "location": "Reykjavik, Iceland",
+      "latitude": 64.139565,
+      "longitude": -21.971603,
+      "timezone": "Atlantic/Reykjavik",
+      "current_weather": {
+        "temperature": 9.9,
+        "windspeed": 16.9,
+        "winddirection": 84,
+        "weathercode": 2,
+        "weather_description": "Partly cloudy",
+        "time": "2025-06-21T19:30"
+      },
+      "additional_data": {
+        "humidity": 88,
+        "precipitation": 0.8,
+        "cloudcover": 100,
+        "visibility": 16500.0,
+        "surface_pressure": 1013.5
+      },
+      "game_descriptors": {
+        "temperature_category": "Cold",
+        "wind_category": "Strong breeze",
+        "cloud_category": "Overcast",
+        "precipitation_category": "Light precipitation",
+        "wind_direction": "E",
+        "weather_description": "Partly cloudy",
+        "atmospheric_summary": "Cold, Overcast"
+      }
+    },
+    {
+      "location": "Singapore",
+      "latitude": 1.375,
+      "longitude": 103.875,
+      "timezone": "Asia/Singapore",
+      "current_weather": {
+        "temperature": 26.6,
+        "windspeed": 1.9,
+        "winddirection": 68,
+        "weathercode": 3,
+        "weather_description": "Overcast",
+        "time": "2025-06-22T03:30"
+      },
+      "additional_data": {
+        "humidity": 90,
+        "precipitation": 0.0,
+        "cloudcover": 100,
+        "visibility": 24140.0,
+        "surface_pressure": 1005.6
+      },
+      "game_descriptors": {
+        "temperature_category": "Warm",
+        "wind_category": "Calm",
+        "cloud_category": "Overcast",
+        "precipitation_category": "No precipitation",
+        "wind_direction": "ENE",
+        "weather_description": "Overcast",
+        "atmospheric_summary": "Warm, Overcast"
+      }
+    }
+  ]
+}

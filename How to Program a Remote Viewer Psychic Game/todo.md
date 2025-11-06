@@ -1,0 +1,23 @@
+- [x] Set up basic Unity scene structure
+- [x] Create main menu UI
+- [x] Create remote viewing session UI
+- [x] Implement coordinate display system
+- [x] Create basic scoring system
+- [x] Set up scene management (switching between menus and game)
+- [x] Test basic UI functionality
+- [x] Prepare for Maptiler 3D integration once Cesium is installed
+- [x] Create comprehensive data collection strategy
+- [x] Develop Wikimedia Commons data collector
+- [x] Develop Flickr API data collector  
+- [x] Create database management system
+- [x] Build automated setup and export tools
+- [x] Create Unity integration guide and scripts
+- [x] **MVP CORE FEATURE: NPC Remote Viewing System**
+  - [x] Random NPC generation with diverse characteristics
+  - [x] NPC placement in geotagged locations
+  - [x] Portrait generation system
+  - [x] Unity integration scripts
+  - [x] Complete MVP package with 10 test NPCs
+  - [x] CIA-methodology inspired game flow
+  - [x] Ready for Unity testing
+
